@@ -1,124 +1,124 @@
 {
-  "updatedAt": "2026-12-01T20:35:33.547Z",
+  "updatedAt": "2026-12-03T01:46:20.210Z",
   "movers": [
     {
-      "symbol": "POWERINDIA",
-      "ltp": 33150,
-      "change": 3.48,
+      "symbol": "TRENT",
+      "ltp": 3450,
+      "change": 3.76,
       "type": "gainer"
     },
     {
-      "symbol": "TVSMOTOR",
-      "ltp": 4371,
-      "change": -5.26,
+      "symbol": "TCS",
+      "ltp": 2522.3,
+      "change": -3.92,
       "type": "loser"
     },
     {
-      "symbol": "TMPV",
-      "ltp": 269.85,
-      "change": 3.45,
-      "type": "gainer"
-    },
-    {
-      "symbol": "ADANIGREEN",
-      "ltp": 1215,
-      "change": -4.69,
-      "type": "loser"
-    },
-    {
-      "symbol": "VAML",
-      "ltp": 391.55,
-      "change": 2.61,
-      "type": "gainer"
-    },
-    {
-      "symbol": "MOTHERSON",
-      "ltp": 166.22,
-      "change": -3.88,
-      "type": "loser"
-    },
-    {
-      "symbol": "HAL",
-      "ltp": 5410,
-      "change": 2.57,
-      "type": "gainer"
-    },
-    {
-      "symbol": "BAJAJ-AUTO",
-      "ltp": 10234,
-      "change": -3,
-      "type": "loser"
-    },
-    {
-      "symbol": "TATAPOWER",
-      "ltp": 330.1,
-      "change": 2.18,
-      "type": "gainer"
-    },
-    {
-      "symbol": "POWERGRID",
-      "ltp": 271.55,
-      "change": -2.93,
-      "type": "loser"
-    },
-    {
-      "symbol": "BEL",
-      "ltp": 419.55,
-      "change": 2.17,
-      "type": "gainer"
-    },
-    {
-      "symbol": "SUNPHARMA",
-      "ltp": 1913.4,
-      "change": -2.87,
-      "type": "loser"
-    },
-    {
-      "symbol": "GODREJCP",
-      "ltp": 934.4,
-      "change": 1.95,
+      "symbol": "DIVISLAB",
+      "ltp": 12450,
+      "change": 2.6,
       "type": "gainer"
     },
     {
       "symbol": "BPCL",
-      "ltp": 302.6,
-      "change": -2.86,
+      "ltp": 290.95,
+      "change": -3.85,
       "type": "loser"
     },
     {
-      "symbol": "TATACONSUM",
-      "ltp": 1133.4,
-      "change": 1.91,
+      "symbol": "ADANIPORTS",
+      "ltp": 1904,
+      "change": 1.95,
       "type": "gainer"
     },
     {
-      "symbol": "TECHM",
-      "ltp": 924.45,
-      "change": -2.74,
+      "symbol": "INDIGO",
+      "ltp": 5470,
+      "change": -3.08,
       "type": "loser"
     },
     {
-      "symbol": "HDFCAMC",
-      "ltp": 2641,
-      "change": 1.88,
+      "symbol": "ABB",
+      "ltp": 7450,
+      "change": 1.5,
       "type": "gainer"
     },
     {
-      "symbol": "GRASIM",
-      "ltp": 3153.6,
-      "change": -2.64,
+      "symbol": "LTM",
+      "ltp": 4234,
+      "change": -3,
       "type": "loser"
     },
     {
-      "symbol": "PIDILITIND",
-      "ltp": 1600.1,
-      "change": 1.72,
+      "symbol": "VAML",
+      "ltp": 399.8,
+      "change": 1.47,
       "type": "gainer"
     },
     {
-      "symbol": "PFC",
-      "ltp": 330.5,
-      "change": -2.61,
+      "symbol": "BAJAJHLDNG",
+      "ltp": 12294,
+      "change": -2.81,
+      "type": "loser"
+    },
+    {
+      "symbol": "ADANIENSOL",
+      "ltp": 1359.3,
+      "change": 1.4,
+      "type": "gainer"
+    },
+    {
+      "symbol": "BRITANNIA",
+      "ltp": 4870,
+      "change": -2.75,
+      "type": "loser"
+    },
+    {
+      "symbol": "TVSMOTOR",
+      "ltp": 4430.8,
+      "change": 1.37,
+      "type": "gainer"
+    },
+    {
+      "symbol": "BSE",
+      "ltp": 3970,
+      "change": -2.7,
+      "type": "loser"
+    },
+    {
+      "symbol": "MAXHEALTH",
+      "ltp": 1048,
+      "change": 1.28,
+      "type": "gainer"
+    },
+    {
+      "symbol": "HCLTECH",
+      "ltp": 1395,
+      "change": -2.69,
+      "type": "loser"
+    },
+    {
+      "symbol": "HINDALCO",
+      "ltp": 921.4,
+      "change": 1.22,
+      "type": "gainer"
+    },
+    {
+      "symbol": "POWERINDIA",
+      "ltp": 32270,
+      "change": -2.65,
+      "type": "loser"
+    },
+    {
+      "symbol": "SIEMENS",
+      "ltp": 3749.5,
+      "change": 1.1,
+      "type": "gainer"
+    },
+    {
+      "symbol": "TMPV",
+      "ltp": 262.85,
+      "change": -2.59,
       "type": "loser"
     }
   ]
