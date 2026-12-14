@@ -1,124 +1,124 @@
 {
-  "updatedAt": "2026-12-11T19:07:18.638Z",
+  "updatedAt": "2026-12-14T18:42:37.881Z",
   "movers": [
     {
-      "symbol": "TVSMOTOR",
-      "ltp": 4480,
-      "change": 3.7,
+      "symbol": "SUNPHARMA",
+      "ltp": 1991,
+      "change": 3.32,
       "type": "gainer"
     },
     {
-      "symbol": "POWERINDIA",
-      "ltp": 30450,
-      "change": -3.49,
+      "symbol": "UNIONBANK",
+      "ltp": 202.56,
+      "change": -5.05,
       "type": "loser"
     },
     {
-      "symbol": "TMPV",
-      "ltp": 266.65,
-      "change": 3.35,
+      "symbol": "HDFCAMC",
+      "ltp": 2758,
+      "change": 2.81,
       "type": "gainer"
     },
     {
-      "symbol": "DRREDDY",
-      "ltp": 1367.8,
-      "change": -3.47,
+      "symbol": "PNB",
+      "ltp": 144.89,
+      "change": -4.01,
       "type": "loser"
-    },
-    {
-      "symbol": "BAJAJHLDNG",
-      "ltp": 12227,
-      "change": 3.33,
-      "type": "gainer"
-    },
-    {
-      "symbol": "MUTHOOTFIN",
-      "ltp": 2491,
-      "change": -2.97,
-      "type": "loser"
-    },
-    {
-      "symbol": "BPCL",
-      "ltp": 305,
-      "change": 3.11,
-      "type": "gainer"
-    },
-    {
-      "symbol": "CGPOWER",
-      "ltp": 785.1,
-      "change": -2.34,
-      "type": "loser"
-    },
-    {
-      "symbol": "AXISBANK",
-      "ltp": 1467.5,
-      "change": 3.05,
-      "type": "gainer"
-    },
-    {
-      "symbol": "ADANIGREEN",
-      "ltp": 1158,
-      "change": -2.28,
-      "type": "loser"
-    },
-    {
-      "symbol": "INDIGO",
-      "ltp": 5820,
-      "change": 2.75,
-      "type": "gainer"
-    },
-    {
-      "symbol": "INFY",
-      "ltp": 1204,
-      "change": -1.95,
-      "type": "loser"
-    },
-    {
-      "symbol": "MOTHERSON",
-      "ltp": 169.25,
-      "change": 2.58,
-      "type": "gainer"
-    },
-    {
-      "symbol": "ADANIENT",
-      "ltp": 2475.4,
-      "change": -1.48,
-      "type": "loser"
-    },
-    {
-      "symbol": "PIDILITIND",
-      "ltp": 1638,
-      "change": 2.39,
-      "type": "gainer"
     },
     {
       "symbol": "VAML",
-      "ltp": 373.25,
-      "change": -1.43,
-      "type": "loser"
-    },
-    {
-      "symbol": "TMCV",
-      "ltp": 426,
-      "change": 2.26,
+      "ltp": 379.95,
+      "change": 2.15,
       "type": "gainer"
     },
     {
-      "symbol": "VEDL",
-      "ltp": 233.99,
-      "change": -1.38,
+      "symbol": "CANBK",
+      "ltp": 131.13,
+      "change": -3.58,
+      "type": "loser"
+    },
+    {
+      "symbol": "HINDALCO",
+      "ltp": 924.7,
+      "change": 2.13,
+      "type": "gainer"
+    },
+    {
+      "symbol": "IDEA",
+      "ltp": 11.34,
+      "change": -3.32,
+      "type": "loser"
+    },
+    {
+      "symbol": "TORNTPHARM",
+      "ltp": 5093,
+      "change": 2.11,
+      "type": "gainer"
+    },
+    {
+      "symbol": "TMCV",
+      "ltp": 413.4,
+      "change": -3.05,
+      "type": "loser"
+    },
+    {
+      "symbol": "SIEMENS",
+      "ltp": 3696.5,
+      "change": 1.81,
+      "type": "gainer"
+    },
+    {
+      "symbol": "BANKBARODA",
+      "ltp": 294.5,
+      "change": -2.08,
       "type": "loser"
     },
     {
       "symbol": "BAJAJ-AUTO",
-      "ltp": 10450,
-      "change": 2.2,
+      "ltp": 10633,
+      "change": 1.75,
       "type": "gainer"
     },
     {
-      "symbol": "HCLTECH",
-      "ltp": 1536.1,
-      "change": -1.31,
+      "symbol": "TVSMOTOR",
+      "ltp": 4390,
+      "change": -2.01,
+      "type": "loser"
+    },
+    {
+      "symbol": "HDFCLIFE",
+      "ltp": 602.2,
+      "change": 1.75,
+      "type": "gainer"
+    },
+    {
+      "symbol": "TRENT",
+      "ltp": 3164,
+      "change": -1.89,
+      "type": "loser"
+    },
+    {
+      "symbol": "BOSCHLTD",
+      "ltp": 57700,
+      "change": 1.41,
+      "type": "gainer"
+    },
+    {
+      "symbol": "HINDZINC",
+      "ltp": 531,
+      "change": -1.84,
+      "type": "loser"
+    },
+    {
+      "symbol": "BAJAJFINSV",
+      "ltp": 1890.9,
+      "change": 1.39,
+      "type": "gainer"
+    },
+    {
+      "symbol": "IRFC",
+      "ltp": 78.5,
+      "change": -1.83,
       "type": "loser"
     }
   ]
