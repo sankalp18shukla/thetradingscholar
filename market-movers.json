@@ -1,124 +1,124 @@
 {
-  "updatedAt": "2026-12-14T18:42:37.881Z",
+  "updatedAt": "2026-12-15T22:45:24.478Z",
   "movers": [
     {
       "symbol": "SUNPHARMA",
-      "ltp": 1991,
-      "change": 3.32,
+      "ltp": 2042.6,
+      "change": 2.59,
       "type": "gainer"
     },
     {
-      "symbol": "UNIONBANK",
-      "ltp": 202.56,
-      "change": -5.05,
+      "symbol": "GAIL",
+      "ltp": 186.65,
+      "change": -7.08,
       "type": "loser"
     },
     {
-      "symbol": "HDFCAMC",
-      "ltp": 2758,
-      "change": 2.81,
+      "symbol": "SBILIFE",
+      "ltp": 1813,
+      "change": 2.2,
       "type": "gainer"
     },
     {
-      "symbol": "PNB",
-      "ltp": 144.89,
-      "change": -4.01,
+      "symbol": "INFY",
+      "ltp": 1164.1,
+      "change": -2.11,
+      "type": "loser"
+    },
+    {
+      "symbol": "LT",
+      "ltp": 4261,
+      "change": 2.05,
+      "type": "gainer"
+    },
+    {
+      "symbol": "VBL",
+      "ltp": 413.7,
+      "change": -1.86,
+      "type": "loser"
+    },
+    {
+      "symbol": "TVSMOTOR",
+      "ltp": 4475.2,
+      "change": 1.94,
+      "type": "gainer"
+    },
+    {
+      "symbol": "POWERGRID",
+      "ltp": 263.5,
+      "change": -1.77,
       "type": "loser"
     },
     {
       "symbol": "VAML",
-      "ltp": 379.95,
-      "change": 2.15,
+      "ltp": 386.5,
+      "change": 1.79,
       "type": "gainer"
     },
     {
-      "symbol": "CANBK",
-      "ltp": 131.13,
-      "change": -3.58,
+      "symbol": "AMBUJACEM",
+      "ltp": 358.5,
+      "change": -1.75,
       "type": "loser"
     },
     {
-      "symbol": "HINDALCO",
-      "ltp": 924.7,
-      "change": 2.13,
+      "symbol": "CUMMINSIND",
+      "ltp": 4313,
+      "change": 1.7,
       "type": "gainer"
+    },
+    {
+      "symbol": "VEDL",
+      "ltp": 230.59,
+      "change": -1.53,
+      "type": "loser"
+    },
+    {
+      "symbol": "EICHERMOT",
+      "ltp": 8460,
+      "change": 1.59,
+      "type": "gainer"
+    },
+    {
+      "symbol": "HDFCAMC",
+      "ltp": 2716,
+      "change": -1.52,
+      "type": "loser"
+    },
+    {
+      "symbol": "UNIONBANK",
+      "ltp": 205.6,
+      "change": 1.5,
+      "type": "gainer"
+    },
+    {
+      "symbol": "BAJAJHLDNG",
+      "ltp": 11910,
+      "change": -1.49,
+      "type": "loser"
+    },
+    {
+      "symbol": "APOLLOHOSP",
+      "ltp": 9576.5,
+      "change": 1.45,
+      "type": "gainer"
+    },
+    {
+      "symbol": "BSE",
+      "ltp": 4060,
+      "change": -1.43,
+      "type": "loser"
     },
     {
       "symbol": "IDEA",
-      "ltp": 11.34,
-      "change": -3.32,
-      "type": "loser"
-    },
-    {
-      "symbol": "TORNTPHARM",
-      "ltp": 5093,
-      "change": 2.11,
-      "type": "gainer"
-    },
-    {
-      "symbol": "TMCV",
-      "ltp": 413.4,
-      "change": -3.05,
-      "type": "loser"
-    },
-    {
-      "symbol": "SIEMENS",
-      "ltp": 3696.5,
-      "change": 1.81,
-      "type": "gainer"
-    },
-    {
-      "symbol": "BANKBARODA",
-      "ltp": 294.5,
-      "change": -2.08,
-      "type": "loser"
-    },
-    {
-      "symbol": "BAJAJ-AUTO",
-      "ltp": 10633,
-      "change": 1.75,
-      "type": "gainer"
-    },
-    {
-      "symbol": "TVSMOTOR",
-      "ltp": 4390,
-      "change": -2.01,
-      "type": "loser"
-    },
-    {
-      "symbol": "HDFCLIFE",
-      "ltp": 602.2,
-      "change": 1.75,
-      "type": "gainer"
-    },
-    {
-      "symbol": "TRENT",
-      "ltp": 3164,
-      "change": -1.89,
-      "type": "loser"
-    },
-    {
-      "symbol": "BOSCHLTD",
-      "ltp": 57700,
+      "ltp": 11.5,
       "change": 1.41,
       "type": "gainer"
     },
     {
-      "symbol": "HINDZINC",
-      "ltp": 531,
-      "change": -1.84,
-      "type": "loser"
-    },
-    {
-      "symbol": "BAJAJFINSV",
-      "ltp": 1890.9,
-      "change": 1.39,
-      "type": "gainer"
-    },
-    {
-      "symbol": "IRFC",
-      "ltp": 78.5,
-      "change": -1.83,
+      "symbol": "ADANIPORTS",
+      "ltp": 1837.9,
+      "change": -1.32,
       "type": "loser"
     }
   ]
