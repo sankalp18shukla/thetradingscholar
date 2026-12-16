@@ -1,124 +1,124 @@
 {
-  "updatedAt": "2026-12-15T22:45:24.478Z",
+  "updatedAt": "2026-12-16T14:00:33.667Z",
   "movers": [
     {
       "symbol": "SUNPHARMA",
-      "ltp": 2042.6,
-      "change": 2.59,
+      "ltp": 2084.3,
+      "change": 2.04,
       "type": "gainer"
     },
     {
-      "symbol": "GAIL",
-      "ltp": 186.65,
-      "change": -7.08,
+      "symbol": "UNIONBANK",
+      "ltp": 195.65,
+      "change": -4.84,
       "type": "loser"
     },
     {
-      "symbol": "SBILIFE",
-      "ltp": 1813,
-      "change": 2.2,
+      "symbol": "NESTLEIND",
+      "ltp": 1315,
+      "change": 2.03,
+      "type": "gainer"
+    },
+    {
+      "symbol": "HCLTECH",
+      "ltp": 1462,
+      "change": -4.37,
+      "type": "loser"
+    },
+    {
+      "symbol": "DMART",
+      "ltp": 3538,
+      "change": 1.74,
+      "type": "gainer"
+    },
+    {
+      "symbol": "SBIN",
+      "ltp": 1074,
+      "change": -4.06,
+      "type": "loser"
+    },
+    {
+      "symbol": "SIEMENS",
+      "ltp": 3765,
+      "change": 1.71,
+      "type": "gainer"
+    },
+    {
+      "symbol": "LTM",
+      "ltp": 4324.8,
+      "change": -3.41,
+      "type": "loser"
+    },
+    {
+      "symbol": "BRITANNIA",
+      "ltp": 4935,
+      "change": 1.57,
       "type": "gainer"
     },
     {
       "symbol": "INFY",
-      "ltp": 1164.1,
-      "change": -2.11,
+      "ltp": 1127.8,
+      "change": -3.12,
       "type": "loser"
     },
     {
-      "symbol": "LT",
-      "ltp": 4261,
-      "change": 2.05,
+      "symbol": "TORNTPHARM",
+      "ltp": 5184.5,
+      "change": 1.53,
       "type": "gainer"
     },
     {
-      "symbol": "VBL",
-      "ltp": 413.7,
-      "change": -1.86,
+      "symbol": "BANKBARODA",
+      "ltp": 287.2,
+      "change": -3.12,
       "type": "loser"
     },
     {
-      "symbol": "TVSMOTOR",
-      "ltp": 4475.2,
-      "change": 1.94,
-      "type": "gainer"
-    },
-    {
-      "symbol": "POWERGRID",
-      "ltp": 263.5,
-      "change": -1.77,
-      "type": "loser"
-    },
-    {
-      "symbol": "VAML",
-      "ltp": 386.5,
-      "change": 1.79,
-      "type": "gainer"
-    },
-    {
-      "symbol": "AMBUJACEM",
-      "ltp": 358.5,
-      "change": -1.75,
-      "type": "loser"
-    },
-    {
-      "symbol": "CUMMINSIND",
-      "ltp": 4313,
-      "change": 1.7,
-      "type": "gainer"
-    },
-    {
-      "symbol": "VEDL",
-      "ltp": 230.59,
-      "change": -1.53,
-      "type": "loser"
-    },
-    {
-      "symbol": "EICHERMOT",
-      "ltp": 8460,
-      "change": 1.59,
-      "type": "gainer"
-    },
-    {
-      "symbol": "HDFCAMC",
-      "ltp": 2716,
-      "change": -1.52,
-      "type": "loser"
-    },
-    {
-      "symbol": "UNIONBANK",
-      "ltp": 205.6,
-      "change": 1.5,
-      "type": "gainer"
-    },
-    {
-      "symbol": "BAJAJHLDNG",
-      "ltp": 11910,
-      "change": -1.49,
-      "type": "loser"
-    },
-    {
-      "symbol": "APOLLOHOSP",
-      "ltp": 9576.5,
-      "change": 1.45,
-      "type": "gainer"
-    },
-    {
-      "symbol": "BSE",
-      "ltp": 4060,
-      "change": -1.43,
-      "type": "loser"
-    },
-    {
-      "symbol": "IDEA",
-      "ltp": 11.5,
+      "symbol": "TATASTEEL",
+      "ltp": 162.26,
       "change": 1.41,
       "type": "gainer"
     },
     {
-      "symbol": "ADANIPORTS",
-      "ltp": 1837.9,
-      "change": -1.32,
+      "symbol": "TVSMOTOR",
+      "ltp": 4340,
+      "change": -3.02,
+      "type": "loser"
+    },
+    {
+      "symbol": "POWERINDIA",
+      "ltp": 31110,
+      "change": 1.19,
+      "type": "gainer"
+    },
+    {
+      "symbol": "CANBK",
+      "ltp": 126.01,
+      "change": -2.87,
+      "type": "loser"
+    },
+    {
+      "symbol": "JINDALSTEL",
+      "ltp": 1101,
+      "change": 1.04,
+      "type": "gainer"
+    },
+    {
+      "symbol": "WIPRO",
+      "ltp": 188.67,
+      "change": -2.84,
+      "type": "loser"
+    },
+    {
+      "symbol": "TMCV",
+      "ltp": 414.2,
+      "change": 0.95,
+      "type": "gainer"
+    },
+    {
+      "symbol": "BAJAJ-AUTO",
+      "ltp": 10480,
+      "change": -2.63,
       "type": "loser"
     }
   ]
