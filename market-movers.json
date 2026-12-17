@@ -1,124 +1,124 @@
 {
-  "updatedAt": "2026-12-16T14:00:33.667Z",
+  "updatedAt": "2026-12-17T09:22:54.066Z",
   "movers": [
     {
-      "symbol": "SUNPHARMA",
-      "ltp": 2084.3,
-      "change": 2.04,
+      "symbol": "ZYDUSLIFE",
+      "ltp": 1336.5,
+      "change": 6.65,
       "type": "gainer"
     },
     {
-      "symbol": "UNIONBANK",
-      "ltp": 195.65,
-      "change": -4.84,
+      "symbol": "VAML",
+      "ltp": 368.2,
+      "change": -4.26,
       "type": "loser"
     },
     {
-      "symbol": "NESTLEIND",
-      "ltp": 1315,
-      "change": 2.03,
+      "symbol": "VBL",
+      "ltp": 432.1,
+      "change": 3.67,
       "type": "gainer"
     },
     {
-      "symbol": "HCLTECH",
-      "ltp": 1462,
-      "change": -4.37,
+      "symbol": "TCS",
+      "ltp": 2489.9,
+      "change": -2.82,
       "type": "loser"
     },
     {
-      "symbol": "DMART",
-      "ltp": 3538,
-      "change": 1.74,
-      "type": "gainer"
-    },
-    {
-      "symbol": "SBIN",
-      "ltp": 1074,
-      "change": -4.06,
-      "type": "loser"
-    },
-    {
-      "symbol": "SIEMENS",
-      "ltp": 3765,
-      "change": 1.71,
-      "type": "gainer"
-    },
-    {
-      "symbol": "LTM",
-      "ltp": 4324.8,
-      "change": -3.41,
-      "type": "loser"
-    },
-    {
-      "symbol": "BRITANNIA",
-      "ltp": 4935,
-      "change": 1.57,
+      "symbol": "CGPOWER",
+      "ltp": 812.6,
+      "change": 2.6,
       "type": "gainer"
     },
     {
       "symbol": "INFY",
-      "ltp": 1127.8,
-      "change": -3.12,
+      "ltp": 1100.9,
+      "change": -2.39,
       "type": "loser"
     },
     {
-      "symbol": "TORNTPHARM",
-      "ltp": 5184.5,
-      "change": 1.53,
+      "symbol": "TRENT",
+      "ltp": 3231.4,
+      "change": 2.41,
       "type": "gainer"
     },
     {
-      "symbol": "BANKBARODA",
-      "ltp": 287.2,
-      "change": -3.12,
-      "type": "loser"
-    },
-    {
-      "symbol": "TATASTEEL",
-      "ltp": 162.26,
-      "change": 1.41,
-      "type": "gainer"
-    },
-    {
-      "symbol": "TVSMOTOR",
-      "ltp": 4340,
-      "change": -3.02,
+      "symbol": "BSE",
+      "ltp": 3949.1,
+      "change": -2.2,
       "type": "loser"
     },
     {
       "symbol": "POWERINDIA",
-      "ltp": 31110,
-      "change": 1.19,
+      "ltp": 31740,
+      "change": 2.03,
       "type": "gainer"
     },
     {
-      "symbol": "CANBK",
-      "ltp": 126.01,
-      "change": -2.87,
+      "symbol": "LTM",
+      "ltp": 4230,
+      "change": -2.19,
       "type": "loser"
     },
     {
-      "symbol": "JINDALSTEL",
-      "ltp": 1101,
-      "change": 1.04,
+      "symbol": "UNIONBANK",
+      "ltp": 199.29,
+      "change": 1.86,
       "type": "gainer"
     },
     {
-      "symbol": "WIPRO",
-      "ltp": 188.67,
-      "change": -2.84,
+      "symbol": "HYUNDAI",
+      "ltp": 1895,
+      "change": -1.86,
+      "type": "loser"
+    },
+    {
+      "symbol": "BANKBARODA",
+      "ltp": 292.2,
+      "change": 1.74,
+      "type": "gainer"
+    },
+    {
+      "symbol": "SHRIRAMFIN",
+      "ltp": 872.5,
+      "change": -1.73,
+      "type": "loser"
+    },
+    {
+      "symbol": "HINDZINC",
+      "ltp": 541,
+      "change": 1.6,
+      "type": "gainer"
+    },
+    {
+      "symbol": "AMBUJACEM",
+      "ltp": 345,
+      "change": -1.71,
+      "type": "loser"
+    },
+    {
+      "symbol": "MAXHEALTH",
+      "ltp": 1123,
+      "change": 1.49,
+      "type": "gainer"
+    },
+    {
+      "symbol": "GODREJCP",
+      "ltp": 892.25,
+      "change": -1.57,
       "type": "loser"
     },
     {
       "symbol": "TMCV",
-      "ltp": 414.2,
-      "change": 0.95,
+      "ltp": 419.65,
+      "change": 1.41,
       "type": "gainer"
     },
     {
-      "symbol": "BAJAJ-AUTO",
-      "ltp": 10480,
-      "change": -2.63,
+      "symbol": "HDFCLIFE",
+      "ltp": 603.45,
+      "change": -1.5,
       "type": "loser"
     }
   ]
