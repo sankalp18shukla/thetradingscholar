@@ -1,124 +1,124 @@
 {
-  "updatedAt": "2026-12-18T15:50:53.648Z",
+  "updatedAt": "2026-12-21T10:12:48.245Z",
   "movers": [
     {
-      "symbol": "BSE",
-      "ltp": 4317.1,
-      "change": 9.21,
+      "symbol": "HAL",
+      "ltp": 5762.5,
+      "change": 3.61,
       "type": "gainer"
-    },
-    {
-      "symbol": "VAML",
-      "ltp": 352,
-      "change": -3.56,
-      "type": "loser"
-    },
-    {
-      "symbol": "SUNPHARMA",
-      "ltp": 2170.8,
-      "change": 4.62,
-      "type": "gainer"
-    },
-    {
-      "symbol": "INDIGO",
-      "ltp": 5582,
-      "change": -2.24,
-      "type": "loser"
-    },
-    {
-      "symbol": "CIPLA",
-      "ltp": 1589.5,
-      "change": 4.54,
-      "type": "gainer"
-    },
-    {
-      "symbol": "BHARTIARTL",
-      "ltp": 2002.4,
-      "change": -1.75,
-      "type": "loser"
-    },
-    {
-      "symbol": "BANKBARODA",
-      "ltp": 303,
-      "change": 4.07,
-      "type": "gainer"
-    },
-    {
-      "symbol": "DLF",
-      "ltp": 793,
-      "change": -1.74,
-      "type": "loser"
     },
     {
       "symbol": "UNIONBANK",
-      "ltp": 206.5,
-      "change": 3.8,
+      "ltp": 195.11,
+      "change": -5.52,
+      "type": "loser"
+    },
+    {
+      "symbol": "MAZDOCK",
+      "ltp": 1904,
+      "change": 2.92,
       "type": "gainer"
     },
     {
-      "symbol": "AXISBANK",
-      "ltp": 1405.4,
-      "change": -1.7,
+      "symbol": "ADANIENT",
+      "ltp": 2265.8,
+      "change": -5.03,
       "type": "loser"
+    },
+    {
+      "symbol": "CUMMINSIND",
+      "ltp": 4331.1,
+      "change": 1.87,
+      "type": "gainer"
     },
     {
       "symbol": "PNB",
-      "ltp": 148.7,
-      "change": 3.36,
+      "ltp": 141.22,
+      "change": -5.03,
+      "type": "loser"
+    },
+    {
+      "symbol": "TITAN",
+      "ltp": 4742,
+      "change": 1.7,
       "type": "gainer"
     },
     {
-      "symbol": "MOTHERSON",
-      "ltp": 166.17,
-      "change": -1.67,
+      "symbol": "AMBUJACEM",
+      "ltp": 324.25,
+      "change": -4.91,
       "type": "loser"
+    },
+    {
+      "symbol": "BEL",
+      "ltp": 426.15,
+      "change": 1.66,
+      "type": "gainer"
+    },
+    {
+      "symbol": "BANKBARODA",
+      "ltp": 288.95,
+      "change": -4.64,
+      "type": "loser"
+    },
+    {
+      "symbol": "WIPRO",
+      "ltp": 189.6,
+      "change": 1.5,
+      "type": "gainer"
+    },
+    {
+      "symbol": "DRREDDY",
+      "ltp": 1327,
+      "change": -4.24,
+      "type": "loser"
+    },
+    {
+      "symbol": "INFY",
+      "ltp": 1115,
+      "change": 1.47,
+      "type": "gainer"
+    },
+    {
+      "symbol": "BOSCHLTD",
+      "ltp": 56600,
+      "change": -4.23,
+      "type": "loser"
+    },
+    {
+      "symbol": "TRENT",
+      "ltp": 3235,
+      "change": 1.22,
+      "type": "gainer"
     },
     {
       "symbol": "CANBK",
-      "ltp": 129.55,
-      "change": 3.31,
-      "type": "gainer"
-    },
-    {
-      "symbol": "CGPOWER",
-      "ltp": 802,
-      "change": -1.47,
+      "ltp": 124.17,
+      "change": -4.15,
       "type": "loser"
-    },
-    {
-      "symbol": "TECHM",
-      "ltp": 960.8,
-      "change": 3.15,
-      "type": "gainer"
-    },
-    {
-      "symbol": "ICICIBANK",
-      "ltp": 1636.3,
-      "change": -1.4,
-      "type": "loser"
-    },
-    {
-      "symbol": "SBIN",
-      "ltp": 1112,
-      "change": 2.7,
-      "type": "gainer"
     },
     {
       "symbol": "SIEMENS",
-      "ltp": 3757.3,
-      "change": -1.31,
-      "type": "loser"
-    },
-    {
-      "symbol": "HAL",
-      "ltp": 5561.5,
-      "change": 2.5,
+      "ltp": 3799.6,
+      "change": 1.13,
       "type": "gainer"
     },
     {
-      "symbol": "POLYCAB",
-      "ltp": 7337,
-      "change": -1.27,
+      "symbol": "CIPLA",
+      "ltp": 1525.6,
+      "change": -4.02,
+      "type": "loser"
+    },
+    {
+      "symbol": "HDFCAMC",
+      "ltp": 2729.4,
+      "change": 1.09,
+      "type": "gainer"
+    },
+    {
+      "symbol": "ADANIENSOL",
+      "ltp": 1269.7,
+      "change": -3.44,
       "type": "loser"
     }
   ]
