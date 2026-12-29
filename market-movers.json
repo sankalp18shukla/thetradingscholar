@@ -1,124 +1,124 @@
 {
-  "updatedAt": "2026-12-28T10:57:29.793Z",
+  "updatedAt": "2026-12-29T10:32:37.304Z",
   "movers": [
     {
-      "symbol": "CUMMINSIND",
-      "ltp": 4347,
-      "change": 3.02,
+      "symbol": "DIVISLAB",
+      "ltp": 13253,
+      "change": 2.31,
       "type": "gainer"
     },
     {
-      "symbol": "BOSCHLTD",
-      "ltp": 2765,
-      "change": -4.66,
+      "symbol": "HAL",
+      "ltp": 5452,
+      "change": -3.42,
       "type": "loser"
     },
     {
-      "symbol": "BAJAJHLDNG",
-      "ltp": 11650,
-      "change": 2.41,
+      "symbol": "TRENT",
+      "ltp": 3264,
+      "change": 1.65,
       "type": "gainer"
     },
     {
-      "symbol": "TMCV",
-      "ltp": 395.1,
-      "change": -1.5,
+      "symbol": "BEL",
+      "ltp": 400,
+      "change": -3.33,
       "type": "loser"
     },
     {
-      "symbol": "MAXHEALTH",
-      "ltp": 1120.4,
-      "change": 2.3,
-      "type": "gainer"
-    },
-    {
-      "symbol": "ADANIPOWER",
-      "ltp": 188.17,
-      "change": -1.48,
-      "type": "loser"
-    },
-    {
-      "symbol": "DRREDDY",
-      "ltp": 1358.5,
-      "change": 2.18,
+      "symbol": "BRITANNIA",
+      "ltp": 4713.8,
+      "change": 1.59,
       "type": "gainer"
     },
     {
       "symbol": "TATACONSUM",
-      "ltp": 1124.8,
-      "change": -1.33,
+      "ltp": 1095.8,
+      "change": -2.58,
       "type": "loser"
     },
     {
-      "symbol": "ADANIPORTS",
-      "ltp": 1835.8,
-      "change": 2.14,
+      "symbol": "MUTHOOTFIN",
+      "ltp": 2490.4,
+      "change": 1.46,
       "type": "gainer"
     },
     {
-      "symbol": "SHRIRAMFIN",
-      "ltp": 862,
-      "change": -1.18,
+      "symbol": "CANBK",
+      "ltp": 121,
+      "change": -2.47,
       "type": "loser"
     },
     {
-      "symbol": "TATACAP",
-      "ltp": 342.65,
-      "change": 1.68,
+      "symbol": "TVSMOTOR",
+      "ltp": 4307.6,
+      "change": 1.36,
       "type": "gainer"
     },
     {
-      "symbol": "BRITANNIA",
-      "ltp": 4640,
-      "change": -1.1,
+      "symbol": "VAML",
+      "ltp": 340.55,
+      "change": -2.2,
       "type": "loser"
     },
     {
-      "symbol": "SIEMENS",
-      "ltp": 3783.4,
-      "change": 1.57,
-      "type": "gainer"
-    },
-    {
-      "symbol": "ADANIENT",
-      "ltp": 2263.5,
-      "change": -1.02,
-      "type": "loser"
-    },
-    {
-      "symbol": "TECHM",
-      "ltp": 904.2,
-      "change": 1.52,
-      "type": "gainer"
-    },
-    {
-      "symbol": "HINDZINC",
-      "ltp": 528.95,
-      "change": -1.02,
-      "type": "loser"
-    },
-    {
-      "symbol": "BAJFINANCE",
-      "ltp": 1089.7,
-      "change": 1.37,
+      "symbol": "BOSCHLTD",
+      "ltp": 2800,
+      "change": 1.27,
       "type": "gainer"
     },
     {
       "symbol": "IDEA",
-      "ltp": 10.74,
-      "change": -0.83,
+      "ltp": 10.54,
+      "change": -1.86,
       "type": "loser"
     },
     {
-      "symbol": "PNB",
-      "ltp": 144.4,
-      "change": 1.34,
+      "symbol": "ABB",
+      "ltp": 7633,
+      "change": 1.1,
       "type": "gainer"
     },
     {
-      "symbol": "ZYDUSLIFE",
-      "ltp": 1300.7,
-      "change": -0.73,
+      "symbol": "HINDALCO",
+      "ltp": 901.7,
+      "change": -1.78,
+      "type": "loser"
+    },
+    {
+      "symbol": "SOLARINDS",
+      "ltp": 19880,
+      "change": 1.02,
+      "type": "gainer"
+    },
+    {
+      "symbol": "IRFC",
+      "ltp": 75.42,
+      "change": -1.78,
+      "type": "loser"
+    },
+    {
+      "symbol": "BAJAJ-AUTO",
+      "ltp": 10437,
+      "change": 0.94,
+      "type": "gainer"
+    },
+    {
+      "symbol": "CIPLA",
+      "ltp": 1513,
+      "change": -1.68,
+      "type": "loser"
+    },
+    {
+      "symbol": "HDFCAMC",
+      "ltp": 2671,
+      "change": 0.88,
+      "type": "gainer"
+    },
+    {
+      "symbol": "POWERINDIA",
+      "ltp": 30600,
+      "change": -1.61,
       "type": "loser"
     }
   ]
